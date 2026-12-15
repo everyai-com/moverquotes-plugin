@@ -1,0 +1,14 @@
+{
+  "name": "moverquotes",
+  "description": "MoverQuotes: Plan a move and compare quotes.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "moverquotes",
+      "source": "./",
+      "description": "Plan a move and compare quotes: estimate move volume, estimate move cost, compare mover quotes, compare diy vs movers, packing timeline, draft quote request."
+    }
+  ]
+}

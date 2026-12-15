@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "moverquotes": {
+      "type": "http",
+      "url": "https://mover-quotes.magicteams.ai/mcp"
+    }
+  }
+}

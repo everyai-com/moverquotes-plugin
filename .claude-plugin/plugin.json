@@ -1,0 +1,32 @@
+{
+  "name": "moverquotes",
+  "version": "1.0.0",
+  "description": "Plan a move and compare quotes: estimate move volume, estimate move cost, compare mover quotes, compare diy vs movers, packing timeline, draft quote request.",
+  "author": {
+    "name": "Magicteams AI"
+  },
+  "homepage": "https://mover-quotes.magicteams.ai/",
+  "repository": "https://github.com/everyai-com/moverquotes-plugin",
+  "license": "MIT",
+  "keywords": [
+    "compare",
+    "cost",
+    "draft",
+    "estimate",
+    "move",
+    "mover",
+    "movers",
+    "packing",
+    "quote",
+    "quotes",
+    "request",
+    "timeline",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "MoverQuotes",
+  "documentationUrl": "https://mover-quotes.magicteams.ai/",
+  "supportUrl": "https://mover-quotes.magicteams.ai/support",
+  "privacyPolicyUrl": "https://mover-quotes.magicteams.ai/privacy",
+  "termsOfServiceUrl": "https://mover-quotes.magicteams.ai/terms"
+}
