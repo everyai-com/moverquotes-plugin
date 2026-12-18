@@ -4,14 +4,8 @@ Plan a move and compare quotes. A Claude plugin by Magicteams AI that connects t
 
 Tools: Estimate move volume, Estimate move cost, Compare mover quotes, Compare DIY vs movers, Packing timeline, Draft quote request.
 
-- Website: https://mover-quotes.magicteams.ai/
-- Privacy: https://mover-quotes.magicteams.ai/privacy
-- Terms: https://mover-quotes.magicteams.ai/terms
-- Support: https://mover-quotes.magicteams.ai/support
+The website, privacy policy, terms and support page are listed in this plugin's manifest.
 
-Install in Claude Code:
+## Install in Claude Code
 
-```
-/plugin marketplace add everyai-com/moverquotes-plugin
-/plugin install moverquotes@moverquotes
-```
+Add this repository as a plugin marketplace in Claude Code, then install the plugin from it.
